@@ -1,0 +1,9 @@
+.ytp-play-button {
+    background-image: url('https://raw.githubusercontent.com/joshuaparktranslate/youtube-icons/main/play.svg') !important;
+    background-size: cover !important;
+}
+
+.ytp-pause-button {
+    background-image: url('https://raw.githubusercontent.com/joshuaparktranslate/youtube-icons/main/pause.svg') !important;
+    background-size: cover !important;
+}
